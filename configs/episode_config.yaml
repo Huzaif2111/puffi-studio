@@ -1,0 +1,22 @@
+episode_id: ep001
+title: ""
+status: planning
+
+characters:
+  - papa_puffi
+
+scenes:
+  - scene_id: s01
+    description: ""
+    workflow: v2v_pose
+    character: papa_puffi
+    motion_source: ""
+    prompt_file: ""
+    output_file: ""
+
+publishing:
+  aspect_ratio: "9:16"
+  target_platforms:
+    - youtube_shorts
+    - instagram_reels
+    - tiktok

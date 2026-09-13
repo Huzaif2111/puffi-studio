@@ -1,0 +1,16 @@
+outputs/*
+!outputs/.gitkeep
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.onnx
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+.env
+.DS_Store
+Thumbs.db
+__pycache__/

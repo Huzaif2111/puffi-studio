@@ -1,0 +1,29 @@
+id: papa_puffi
+display_name: Papa Puffi
+class: recurring
+consistency_level: critical
+
+reference:
+  master_image: characters/papa_puffi/refs/master.png
+  approved_refs: []
+
+generation:
+  default_workflow: v2v_pose
+  model: ltx-2.5-bf16
+  text_encoder: gemma4-12b-with-proj-ltx-2.5-bf16.safetensors
+  union_lora: ltx-2.3-22b-ic-lora-union-control-ref0.5.safetensors
+  guide_strength: 0.60
+  fps: 24
+  duration_seconds: 5
+
+identity_rules:
+  fur_color: caramel-beige
+  body_shape: round
+  legs: tiny
+  arms: short
+  eyes: large_round_dark
+  face_structure: fixed_reference
+
+status:
+  locked: false
+  approved_for_production: false

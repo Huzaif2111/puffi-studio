@@ -1,0 +1,37 @@
+test_id: test_001
+date: ""
+character: papa_puffi
+episode_id: ""
+scene_id: ""
+
+workflow:
+  id: papa_puffi_v2v_pose
+  version: v1
+
+inputs:
+  reference_image: ""
+  motion_source: ""
+  prompt: ""
+  negative_prompt: ""
+
+settings:
+  guide_strength: 0.60
+  control_lora_strength: 1.0
+  fps: 24
+  duration_seconds: 5
+  seed: null
+
+result:
+  output_file: ""
+  keep: false
+
+scores:
+  identity: null
+  face_consistency: null
+  body_proportions: null
+  motion_quality: null
+  flicker: null
+  overall: null
+
+problems: []
+notes: ""
